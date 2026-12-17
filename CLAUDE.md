@@ -3,7 +3,7 @@
 ## 当前版本与基底
 
 - 最新稳定版：`newest-version/Hiscore_v3.0.html`，SHA-256 `41f0d270681d701f6c76ba0b73aa2ad5f2451ccbaf5dc1f955a7f0dbd9925b9a`。
-- 当前最新成品：`newest-version/Hiscore_v3.5.html`（2026-11-27）。
+- 当前最新成品：`newest-version/Hiscore_v4.2.html`（2026-12-01）。
 - GitHub Pages 发布副本：`docs/index.html`（与最新稳定版一致，更新时运行 `scripts/sync-pages.sh`）。
 - v3.1–v3.4 已归档：`迭代版本/S3/v3.1/` 至 `迭代版本/S3/v3.4/`；v3.0 已归档：`迭代版本/S3/v3.0/Hiscore_v3.0.html`。
 - v3.0 迭代源文件：`迭代版本/S3/v3.0.beta/Hiscore_v3.0.beta.html`（与稳定版内容一致）。
